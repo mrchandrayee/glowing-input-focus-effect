@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080b0d">
+  <title>Glowing Input — On Focus Effect</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <header class="page-header">
+      <span class="eyebrow">CSS INTERACTION DEMO</span>
+      <h1>Glowing Input <span>(On Focus) Effect</span></h1>
+      <p>Click or tab into an input to activate the cyan glow.</p>
+    </header>
+
+    <section class="login-card" aria-labelledby="login-title">
+      <div class="card-accent"></div>
+      <h2 id="login-title">Welcome Back</h2>
+      <p class="card-subtitle">Sign in to continue</p>
+
+      <form id="loginForm" novalidate>
+        <div class="form-field">
+          <label for="email">Email Address</label>
+          <input id="email" name="email" type="email"
+                 placeholder="Enter your email" autocomplete="username"
+                 required>
+          <small class="field-error" id="emailError"></small>
+        </div>
+
+        <div class="form-field">
+          <label for="password">Password</label>
+          <div class="password-wrap">
+            <input id="password" name="password" type="password"
+                   placeholder="Enter your password"
+                   autocomplete="current-password" minlength="6" required>
+            <button type="button" class="toggle-password" id="togglePassword"
+                    aria-label="Show password">Show</button>
+          </div>
+          <small class="field-error" id="passwordError"></small>
+        </div>
+
+        <div class="form-options">
+          <label class="remember"><input type="checkbox" name="remember"> <span>Remember me</span></label>
+          <a href="#" id="forgotLink">Forgot password?</a>
+        </div>
+
+        <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+        <button class="login-button" type="submit">
+          <span>Login</span><span class="button-arrow" aria-hidden="true">→</span>
+        </button>
+      </form>
+      <p class="signup">Don't have an account? <a href="#" id="signupLink">Sign up</a></p>
+    </section>
+
+    <footer>PURE HTML · CSS · JAVASCRIPT <span>•</span> NEON FOCUS INTERACTION</footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
